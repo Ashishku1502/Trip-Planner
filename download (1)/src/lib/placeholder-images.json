@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "travel-hero",
+      "description": "A stunning landscape representing travel and adventure.",
+      "imageUrl": "https://picsum.photos/seed/travel-hero/1200/600",
+      "imageHint": "travel destination"
+    }
+  ]
+}
